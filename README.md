@@ -52,7 +52,7 @@ the malicious code executed.
 
 ### 3. Protected version (defense applied)
 
-javac VictimApp_Protected.java
+javac SafeMathLib.java VictimApp_Protected.java
 java -cp . VictimApp_Protected
 
 This version detects the name mismatch and blocks execution before any

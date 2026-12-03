@@ -36,27 +36,27 @@ java -version
 
 ## How to Run
 
-### 1. Normal usage (no attack)
+### 1. Normal Usage (No Attack)
 
+```bash
 javac SafeMathLib.java VictimApp.java
 java -cp . VictimApp
+```
 
+### 2. Attack Simulation
 
-### 2. Attack simulation (typo mistake)
-
+```bash
 javac SafeMathLlb.java VictimApp_Attacked.java
 java -cp . VictimApp_Attacked
+```
 
-After running, check `hacked_proof.txt` — it will contain a new line proving
-the malicious code executed.
+### 3. Protected Version
 
-### 3. Protected version (defense applied)
-
+```bash
 javac SafeMathLib.java VictimApp_Protected.java
 java -cp . VictimApp_Protected
+```
 
-This version detects the name mismatch and blocks execution before any
-malicious code can run.
 
 ## Defense Mechanism
 
